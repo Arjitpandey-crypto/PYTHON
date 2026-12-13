@@ -1,0 +1,7 @@
+a = input("enter the nuber:")
+b =int(a)
+print(b,(type(b)))
+c = float(a)
+print(c,(type(c)))
+d = str(a)
+print(d,(type(d)))
